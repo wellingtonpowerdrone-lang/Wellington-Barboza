@@ -1,0 +1,5 @@
+{
+  "name": "Controle de Abastecimento",
+  "description": "Um aplicativo para gerenciar o abastecimento de combustível para veículos e máquinas, registrar a entrada de diesel e visualizar históricos e dashboards. Funciona offline, armazenando todos os dados localmente no navegador.",
+  "requestFramePermissions": []
+}
